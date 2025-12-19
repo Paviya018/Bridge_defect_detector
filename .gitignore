@@ -1,0 +1,31 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# YOLO model weights and checkpoints
+runs/
+*.pt
+*.pth
+*.onnx
+
+# Dataset images (large files)
+train/images/
+valid/images/
+test/images/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp

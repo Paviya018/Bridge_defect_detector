@@ -1,0 +1,17 @@
+{
+  "name": "BridgeGuard AI",
+  "short_name": "BridgeGuard",
+  "description": "AI-Powered Bridge Damage Detection & Analysis",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/app_logo_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

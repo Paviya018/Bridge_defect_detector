@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Bridge Rust - v1 2024-04-12 6-21pm', 'Spalling8 - v1 yu chieh tai', 'crack - v2 2022-09-29 2-14pm']
+
+roboflow:
+  workspace: ragasudha
+  project: bridge_final_fresh
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ragasudha/bridge_final_fresh/dataset/1
